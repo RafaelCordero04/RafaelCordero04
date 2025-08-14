@@ -1,6 +1,10 @@
 <h1 align="center">Hi 👋, I'm Rafael Cordero</h1>
 <h3 align="center">A passionate frontend developer from Colombia</h3>
 
+- 📫 How to reach me **corderodrafa@gmail.com**
+
+- ⚡ Fun fact **I don´t know, does anyone know?**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://instagram.com/@rafaelcordero" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@rafaelcordero" height="30" width="40" /></a>
